@@ -1,6 +1,6 @@
 This wiki will serve as some notes for cesium-terrain-builder
 
-# Compile & Building cesium-terrain-builder
+## Compile & Building cesium-terrain-builder
 ### Prerequisites
 I built this application using:
 * [MSVC 2017 Community](https://visualstudio.microsoft.com/downloads/)
