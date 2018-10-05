@@ -11,11 +11,19 @@ I built this application using:
 ### Compilation
 * Use the VS2017 x64 Developer command line
 * Navigate to the project directory
+* Download the GDAL distribution for source headers/libs & Extract to a local folder
+* Setup the `GDAL_DIR` environment variable to point to the root folder where `\include` and `\lib` reside
+* Download ZLIB and extract to a local directory
+* Setup the `ZLIB_LIBRARY` and `ZLIB_INCLUDE_DIR` environment variables to point to the zlib headers & lib
 
-```c:\dev\cesium-terrain-builder>mkdir build
+```
+c:\dev\cesium-terrain-builder>mkdir build
 c:\dev\cesium-terrain-builder>cd build
 ```
 
 * Use MSVC's already available `cmake` command
 
 `c:\dev\cesium-terrain-builder\build>cmake .. -G "Visual Studio 15 2017 Win64"`
+
+* I opened the MSVC2017 solution file, and compiled through the IDE.
+* You can use the `cmake` command line as well.
