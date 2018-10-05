@@ -7,15 +7,14 @@ I built this application using:
 * [GDAL 2.3.1](http://www.gisinternals.com/release.php)
 * [ZLIB 1.2.8](https://www.bruot.org/hp/libraries/)
 * [sqlite3](https://www.sqlite.org/download.html)
+* Download the GDAL distribution for source headers/libs & Extract to a local folder
+* Setup the `GDAL_DIR` environment variable to point to the root folder where `\include` and `\lib` reside
+* Download ZLIB and extract to a local directory
+* Setup the `ZLIB_LIBRARY` and `ZLIB_INCLUDE_DIR` environment variables to point to the zlib headers & lib 
 
 ### Compilation
 * Use the VS2017 x64 Developer command line
 * Navigate to the project directory
-* Download the GDAL distribution for source headers/libs & Extract to a local folder
-* Setup the `GDAL_DIR` environment variable to point to the root folder where `\include` and `\lib` reside
-* Download ZLIB and extract to a local directory
-* Setup the `ZLIB_LIBRARY` and `ZLIB_INCLUDE_DIR` environment variables to point to the zlib headers & lib
-
 ```
 c:\dev\cesium-terrain-builder>mkdir build
 c:\dev\cesium-terrain-builder>cd build
