@@ -13,7 +13,8 @@ I built this application using:
 * Navigate to the project directory
 
 ```c:\dev\cesium-terrain-builder>mkdir build
-c:\dev\cesium-terrain-builder>cd build```
+c:\dev\cesium-terrain-builder>cd build
+```
 
 * Use MSVC's already available `cmake` command
 
