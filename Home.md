@@ -11,7 +11,8 @@ I built this application using:
 ### Compilation
 * Use the VS2017 x64 Developer command line
 * Navigate to the project directory
-** `c:\dev\cesium-terrain-builder>mkdir build`
-** `c:\dev\cesium-terrain-builder>cd build`
+`c:\dev\cesium-terrain-builder>mkdir build`
+`c:\dev\cesium-terrain-builder>cd build`
+
 * Use MSVC's already available `cmake` command
-** `c:\dev\cesium-terrain-builder\build>cmake .. -G "Visual Studio 15 2017 Win64"`
+`c:\dev\cesium-terrain-builder\build>cmake .. -G "Visual Studio 15 2017 Win64"`
