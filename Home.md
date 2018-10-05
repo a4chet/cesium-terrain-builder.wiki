@@ -24,5 +24,4 @@ c:\dev\cesium-terrain-builder>cd build
 
 `c:\dev\cesium-terrain-builder\build>cmake .. -G "Visual Studio 15 2017 Win64"`
 
-* I opened the MSVC2017 solution file, and compiled through the IDE.
-* You can use the `cmake` command line as well.
+Open the MSVC2017 solution file, and compiled through the IDE, or alternatively use the `cmake` command line to build binaries. The binaries are in the `\build` directory under `\tools` and `\src`
