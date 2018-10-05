@@ -2,7 +2,7 @@ This wiki will serve as some notes for cesium-terrain-builder
 
 ## Compile & Building cesium-terrain-builder
 ### Prerequisites
-I built this application using:
+This repo's binaries were built using:
 * [MSVC 2017 Community](https://visualstudio.microsoft.com/downloads/)
 * [GDAL 2.3.1](http://www.gisinternals.com/release.php)
 * [ZLIB 1.2.8](https://www.bruot.org/hp/libraries/)
